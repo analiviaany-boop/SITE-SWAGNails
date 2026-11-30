@@ -827,42 +827,44 @@ footer > span {
 
 
 /* ========================================
-   13. ESTAMPA DE ONCINHA — SWAG NAILS
+   ESTAMPA DE ONCINHA — SWAG NAILS
 ======================================== */
 
 /* Estampa decorativa da página inicial */
 .animal {
-  background-image: url("imagens/oncinha-roxa.png");
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
+    background-image: url("imagens/oncinha-roxa.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
-/* Estampa na imagem decorativa do início */
+/* Estampa na área decorativa */
 .photo-placeholder {
-  background-image:
-    linear-gradient(#160d1d30, #160d1d30),
-    url("imagens/oncinha-roxa.jpg");
-  background-size: cover;
-  background-position: center;
+    background-image:
+        linear-gradient(#160d1d30, #160d1d30),
+        url("imagens/oncinha-roxa.jpg");
+
+    background-size: cover;
+    background-position: center;
 }
 
 /* Estampa na seção de agendamento */
 .booking {
-  background-image:
-    linear-gradient(#160d1d75, #160d1d75),
-    url("imagens/oncinha-roxa.jpg");
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
+    background-image:
+        linear-gradient(#160d1d75, #160d1d75),
+        url("imagens/oncinha-roxa.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
 /* Ajuste para telas menores */
 @media (max-width: 760px) {
-  .animal,
-  .photo-placeholder,
-  .booking {
-    background-position: center;
-    background-size: cover;
-  }
+    .animal,
+    .photo-placeholder,
+    .booking {
+        background-position: center;
+        background-size: cover;
+    }
 }
