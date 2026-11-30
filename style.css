@@ -209,7 +209,7 @@ img {
   height: 88%;
   position: absolute;
 
-  background: url("imagens/oncinha-roxa.png") center/cover;
+  background: url("./imagens/oncinha-roxa.jpg") center/cover;
 
   transform: rotate(7deg);
   clip-path: polygon(10% 0, 100% 7%, 91% 100%, 0 87%);
@@ -235,7 +235,7 @@ img {
   align-items: center;
   justify-content: center;
 
-  background: url("imagens/oncinha-roxa.png") center/cover;
+  background: url("./imagens/oncinha-roxa.jpg") center/cover;
   color: white;
   text-align: center;
   font: 45px "Playfair Display", serif;
@@ -590,7 +590,7 @@ img {
 
   background:
     linear-gradient(#1c0d2880, #1c0d2880),
-    url("imagens/oncinha-roxa.png") center/cover;
+    url("./imagens/oncinha-roxa.jpg") center/cover;
 
   scroll-margin-top: 30px;
 }
